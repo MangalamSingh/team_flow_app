@@ -8,7 +8,7 @@ const authRoutes = require('./routes/authRoutes.js');
 const projectRoutes = require('./routes/projectRoutes.js');
 const taskRoutes = require('./routes/taskRoutes.js');
 
-dotenv.config();
+dotenv.config({ path: path.join(__dirname, '.env') });
 
 // Connect to MongoDB
 connectDB();
