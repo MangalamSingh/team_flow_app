@@ -4,8 +4,8 @@
 TeamFlow is a full-stack web application designed for managing projects, team members, and tasks with role-based access control (Admin/Member).
 
 ## Submission Information
-- **Live URL**: [Replace with your Railway URL after deployment]
-- **GitHub Repo**: https://github.com/JATINSINGH514/TeamFlow
+- **Live URL**: teamflowapp-production.up.railway.app
+- **GitHub Repo**: https://github.com/MangalamSingh/team_flow_app
 
 ## Tech Stack
 - **Frontend**: React.js (Vite), Tailwind CSS, React Router DOM, Chart.js
@@ -16,7 +16,7 @@ TeamFlow is a full-stack web application designed for managing projects, team me
 This project is configured as a Monorepo for zero-config Railway deployment.
 1. Create an account on [Railway.app](https://railway.app/).
 2. Click **New Project** -> **Deploy from GitHub repo**.
-3. Select this repository (`JATINSINGH514/TeamFlow`).
+3. Select this repository.
 4. Railway will automatically detect the root `package.json`, build the frontend, and start the backend serving the static files!
 5. *Optional*: Add the `MONGO_URI` and `JWT_SECRET` variables in the Railway "Variables" tab.
 
