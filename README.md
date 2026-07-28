@@ -5,7 +5,7 @@ TeamFlow is a full-stack web application designed for managing projects, team me
 
 ## Submission Information
 - **Live URL**: teamflowapp-production.up.railway.app
-- **GitHub Repo**: https://github.com/MangalamSingh/team_flow_app
+- **GitHub Repo**: [https://github.com/MangalamSingh/team-flow-app.git](https://github.com/MangalamSingh/team-flow-app)
 
 ## Tech Stack
 - **Frontend**: React.js (Vite), Tailwind CSS, React Router DOM, Chart.js
